@@ -1,0 +1,14 @@
+{
+    "name": "svg-fixer",
+    "version": "1.0.0",
+    "scripts": {
+    },
+    "dependencies": {
+    },
+    "devDependencies": {
+        "oslllo-svg-fixer": "4.0.1"
+    },
+    "engines": {
+        "node": ">=16.0.0"
+    }
+}
